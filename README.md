@@ -37,17 +37,17 @@ cp corpus/everyday/*.html mine/
 ## The scoreboard
 
 <!-- scoreboard:start (written by harness/publish.py from results/; edits here are overwritten) -->
-**marqius-wkhtmltopdf 0.12.19** beside **wkhtmltopdf 0.12.6**, checked 7 December 2026, 05:43 UTC on GitHub Actions, x86-64, 4 CPUs: [the run's log](https://github.com/marqiushq/wkhtmltopdf-parity/actions/runs/47758334664) · [full report](results/0.12.19/linux-amd64/report.md) · [every document](results/0.12.19/linux-amd64/scores.csv)
+**marqius-wkhtmltopdf 0.12.19** beside **wkhtmltopdf 0.12.6**, checked 14 December 2026, 06:26 UTC on GitHub Actions, x86-64, 4 CPUs: [the run's log](https://github.com/marqiushq/wkhtmltopdf-parity/actions/runs/49226928279) · [full report](results/0.12.19/linux-amd64/report.md) · [every document](results/0.12.19/linux-amd64/scores.csv)
 
 | What was converted | Documents | Parity | Overlay | Same pages | Appearance only | Content differs | Speed |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Business documents (`everyday`) | 8 | 0.9909 | 0.996 | 3 | 4 | 1 | 37× |
-| CSS features, one to a page (`print`) | 78 | 0.9927 | 0.991 | 61 | 12 | 5 | 42× |
-| **The 86 published documents together** | **86** | **0.9926** | 0.992 | 64 | 16 | 6 | **41×** |
-| wkhtmltopdf's own options (`options`) | 19 | 0.9703 | 0.958 | 3 | 15 | 1 | 25× |
-| Languages and scripts (`international`) | 10 | 0.8196 | 0.999 | 2 | 2 | 6 | 20× |
+| Business documents (`everyday`) | 8 | 0.9909 | 0.996 | 3 | 4 | 1 | 30× |
+| CSS features, one to a page (`print`) | 78 | 0.9927 | 0.991 | 61 | 12 | 5 | 34× |
+| **The 86 published documents together** | **86** | **0.9926** | 0.992 | 64 | 16 | 6 | **33×** |
+| wkhtmltopdf's own options (`options`) | 19 | 0.9703 | 0.958 | 3 | 15 | 1 | 22× |
+| Languages and scripts (`international`) | 10 | 0.8196 | 0.999 | 2 | 2 | 6 | 19× |
 
-Speed is the time to convert the published documents one after another, wkhtmltopdf's divided by marqius-wkhtmltopdf's: 19.4 s against 0.47 s (median of 3 runs); 4× with wkhtmltopdf's 200 ms script wait turned off for both.
+Speed is the time to convert the published documents one after another, wkhtmltopdf's divided by marqius-wkhtmltopdf's: 20.2 s against 0.61 s (median of 3 runs); 5× with wkhtmltopdf's 200 ms script wait turned off for both.
 
 Sizes: the 86 PDFs come to 1.1 MB from wkhtmltopdf and 0.8 MB from marqius-wkhtmltopdf. The `marqius/wkhtmltopdf` image is 29 MB unpacked; the image wkhtmltopdf runs in here, with its fonts, 330 MB.
 
@@ -57,7 +57,7 @@ On GitHub Actions, ARM64, 4 CPUs: the same parity in every set, 32× faster ([re
 
 | Version | Checked | Business documents | CSS features | Published 86 | Options | Languages | Speed |
 |---|---|---:|---:|---:|---:|---:|---:|
-| [0.12.19](results/0.12.19/linux-amd64/report.md) | 2026-12-07 | 0.9909 | 0.9927 | 0.9926 | 0.9703 | 0.8196 | 41× |
+| [0.12.19](results/0.12.19/linux-amd64/report.md) | 2026-12-14 | 0.9909 | 0.9927 | 0.9926 | 0.9703 | 0.8196 | 33× |
 | [0.12.18](results/0.12.18/linux-amd64/report.md) | 2026-12-02 | 0.9909 | 0.9927 | 0.9926 | 0.9703 | 0.8196 | 27× |
 | [0.12.17](results/0.12.17/linux-amd64/report.md) | 2026-11-30 | 0.9909 | 0.9927 | 0.9926 | 0.9703 | 0.8196 | 38× |
 | [0.12.16](results/0.12.16/linux-amd64/report.md) | 2026-11-25 | 0.9909 | 0.9927 | 0.9926 | 0.9703 | 0.8196 | 40× |
